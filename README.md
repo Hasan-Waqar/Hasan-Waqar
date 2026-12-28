@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://hasan-waqar.github.io"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio "/></a>
   <a href="https://www.linkedin.com/in/hasan-waqar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn "/></a>
-  <a href="mailto:hasanwaqar13.9.3@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email "/></a>
+  <a href="mailto:hasanwaqar13.9.3@gmail.com"><img src="https://img.shields.io/badge/hasanwaqar13.9.3%40gmail.com-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="hasanwaqar13.9.3@gmail.com"/></a>
 </p>
 
 I build AI systems that actually run: **RAG and LLM pipelines**, **computer vision**, **on-device ML**, and
