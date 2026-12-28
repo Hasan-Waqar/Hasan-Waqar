@@ -15,7 +15,7 @@ where AI meets a real product.
 
 ## Selected work
 
-### 📄 Offline ID-Document Reader (Android)
+### 📄 [Offline ID-Document Reader (Android)](https://github.com/Hasan-Waqar/bform-reader)
 Takes a phone photo of a handwritten or printed registration document and turns it
 into checked, structured data, fully offline.
 - Custom CRNN models (CNN + BiLSTM + CTC) in PyTorch → ONNX, running on-device
@@ -24,7 +24,7 @@ into checked, structured data, fully offline.
 - Urdu/Sindhi name reader trained on synthetic HarfBuzz-rendered text plus self-training
 - **~88%** of ID numbers and dates read correctly on 45 hand-labelled real photos;
   **92.5%** on layouts it was never built for; runs on a budget 32-bit phone
-- *Private code.*
+- Kotlin app, training tools and synthetic test documents in the repo (trained models and real data not included)
 
 ### 📊 [Multimodal RAG for Documents with Tables](https://github.com/Hasan-Waqar/multimodal-rag)
 Standard PDF parsers scramble tables, so this pipeline doesn't parse them: it reads
