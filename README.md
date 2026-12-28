@@ -76,7 +76,7 @@ NDCG@5 0.940, MAP 0.966.
 ### More
 - **MLOps Labs:** Dockerized inference API on Kubernetes with HPA autoscaling
   (1→5 pods), GPU training via GitHub Actions, Prometheus + Grafana monitoring
-- **English→Urdu Translation:** fine-tuned mBART-50, validation BLEU 57.2
+- **[English→Urdu Translation](https://github.com/Hasan-Waqar/english-urdu-translation):** fine-tuned mBART-50 on 22k sentence pairs, validation BLEU 57.2
 - **[Secure Chat](https://github.com/Hasan-Waqar/secure-chat-e2e):** end-to-end
   encrypted chat with its own CA, forward secrecy and signed messages
 - **[Budget Tracker](https://github.com/Hasan-Waqar/budget-tracker-app):** full-stack
