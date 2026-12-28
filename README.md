@@ -26,13 +26,13 @@ into checked, structured data, fully offline.
   **92.5%** on layouts it was never built for; runs on a budget 32-bit phone
 - *Private code.*
 
-### 📊 Multimodal RAG for Documents with Tables
+### 📊 [Multimodal RAG for Documents with Tables](https://github.com/Hasan-Waqar/multimodal-rag)
 Standard PDF parsers scramble tables, so this pipeline doesn't parse them: it reads
 the page as an image.
 - 300-DPI page renders → EasyOCR, text and CLIP image embeddings in ChromaDB
-- Retrieve 30, rerank with bge-reranker, answer with 4-bit Mistral-7B on a single T4
+- Retrieve 40, rerank with bge-reranker, answer from the top 7 with 4-bit Mistral-7B on a single T4
 - The reranker fixed vocabulary mismatch ("Deadlines" vs "Schedule of Deliverables")
-- Precision@5 = 1.0 on a small evaluation set
+- Right source page in the top 5 for every question (Precision@5 = 1.0, small 3-question test)
 
 ### 🏥 [Vital Guardian: ICU Monitoring](https://github.com/Hasan-Waqar/vital-guardian) (final year project, 3-person team)
 A system that watches and listens for falls, seizures and distress in ICU patients,
@@ -69,7 +69,7 @@ YOLOv8 and a from-scratch Attention Res-U-Net on the TACO litter dataset. Augmen
 plus test-time augmentation lifted recall by **~45%** (0.232 → 0.335) and mAP@50
 from 0.208 to 0.281. *(2-person team)*
 
-### 🔎 Semantic Product Search
+### 🔎 [Semantic Product Search](https://github.com/Hasan-Waqar/semantic-product-search)
 BERT cross-encoder fine-tuned on 200k Amazon ESCI query–product pairs.
 NDCG@5 0.940, MAP 0.966.
 
