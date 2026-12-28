@@ -34,7 +34,7 @@ the page as an image.
 - The reranker fixed vocabulary mismatch ("Deadlines" vs "Schedule of Deliverables")
 - Precision@5 = 1.0 on a small evaluation set
 
-### 🏥 Vital Guardian: ICU Monitoring (final year project, 3-person team)
+### 🏥 [Vital Guardian: ICU Monitoring](https://github.com/Hasan-Waqar/vital-guardian) (final year project, 3-person team)
 A system that watches and listens for falls, seizures and distress in ICU patients,
 with all raw video and audio processed locally. Only structured events ever leave
 the device.
