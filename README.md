@@ -6,11 +6,15 @@
   <a href="mailto:hasanwaqar13.9.3@gmail.com"><img src="https://img.shields.io/badge/hasanwaqar13.9.3%40gmail.com-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="hasanwaqar13.9.3@gmail.com"/></a>
 </p>
 
-I build AI systems that actually run: **RAG and LLM pipelines**, **computer vision**, **on-device ML**, and
-the **MLOps** that takes them to production. I enjoy the part after the notebook: messy real-world input,
-the hardware you actually have, and an app people can use.
+I'm a Computer Science graduate from **FAST-NUCES** (3.51 CGPA, 2× Dean's List) who builds AI systems end to end:
+from custom models running offline on a budget phone to LLM pipelines and production MLOps.
 
-Before that I shipped production web apps (MERN, Laravel). BS Computer Science, **FAST-NUCES** (3.51 CGPA, 2× Dean's List).
+- 📱 **On-device ML:** offline document-OCR app with custom CRNNs for digits and Urdu/Sindhi names: **~88%** on real photos, **92.5%** on unseen layouts, runs on a 32-bit phone
+- 🏥 **Multimodal AI:** ICU monitoring that fuses vision, audio and an LLM verifier: **97.2% accuracy, 1.8% false alarms, 1.31 s alerts**
+- 🧠 **GenAI & NLP:** multimodal RAG with 4-bit Mistral-7B on a single T4 · BERT semantic search (**NDCG@5 0.940**) · English→Urdu mBART (**BLEU 57.2**)
+- 🏭 **MLOps:** drift detection and auto-retraining, FastAPI on AWS EC2, Docker, Prometheus + Grafana + Slack alerts, GitHub Actions CI/CD
+- ⚡ **Low-level:** CUDA C++ neural network rewritten down to cuBLAS on tensor cores: training **48 s → 0.19 s (~255× faster)**
+- 💻 **Full-stack:** production MERN and Laravel apps shipped during industry internships
 
 ## Featured projects
 
