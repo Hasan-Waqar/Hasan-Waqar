@@ -74,8 +74,7 @@ BERT cross-encoder fine-tuned on 200k Amazon ESCI query–product pairs.
 NDCG@5 0.940, MAP 0.966.
 
 ### More
-- **MLOps Labs:** Dockerized inference API on Kubernetes with HPA autoscaling
-  (1→5 pods), GPU training via GitHub Actions, Prometheus + Grafana monitoring
+- **[MLOps Pipeline](https://github.com/Hasan-Waqar/mlops-pipeline):** drift detection and auto-retraining, FastAPI on AWS EC2, Prometheus + Grafana + Slack alerting, GitHub Actions CI/CD
 - **[English→Urdu Translation](https://github.com/Hasan-Waqar/english-urdu-translation):** fine-tuned mBART-50 on 22k sentence pairs, validation BLEU 57.2
 - **[Secure Chat](https://github.com/Hasan-Waqar/secure-chat-e2e):** end-to-end
   encrypted chat with its own CA, forward secrecy and signed messages
