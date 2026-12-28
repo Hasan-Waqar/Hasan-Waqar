@@ -53,6 +53,7 @@ One network written four times, from plain C to cuBLAS on tensor cores, with eve
 - ♻️ **[Waste Detection & Segmentation](https://github.com/Hasan-Waqar/taco-waste-detection):** YOLOv8 + attention Res-U-Net on TACO, +45% recall
 - 🗣️ **[English → Urdu Translation](https://github.com/Hasan-Waqar/english-urdu-translation):** fine-tuned mBART-50, BLEU 57.2
 - 🔐 **[Secure Chat](https://github.com/Hasan-Waqar/secure-chat-e2e):** end-to-end encrypted chat with its own CA and forward secrecy
+- 🏢 **[HR Management System](https://github.com/Hasan-Waqar/hr-management-system):** Django + PostgreSQL, leave approvals and a dashboard per role (team of 3)
 - 💸 **[Budget Tracker](https://github.com/Hasan-Waqar/budget-tracker-app):** full-stack MERN app with JWT cookie auth and admin roles ([live](https://budget-tracker-app-pi-lovat.vercel.app))
 - 🕸️ **[Parallel Dynamic Shortest Paths](https://github.com/Hasan-Waqar/dynamic-sssp-parallel):** incremental SSSP with OpenMP and MPI + METIS
 - 🏎️ **[TORCS AI Driver](https://github.com/Hasan-Waqar/torcs-ai-driver):** neural networks that learn to race from human laps
